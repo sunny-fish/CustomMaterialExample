@@ -2,7 +2,7 @@
 ## CustomMaterial Example
 This playground demonstrates how to supply custom shaders to RealityKit objects.
 
-Made by Eric Berna, 2016. This is free and unencumbered software released into the public domain (see LICENSE file).
+Made by Eric Berna, 2016. Copyright 2016-2026 Sunny Fish, LLC. Licensed under MIT-0 (see LICENSE file).
 */
 import SwiftUI
 import RealityKit
